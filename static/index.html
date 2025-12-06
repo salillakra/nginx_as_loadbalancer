@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome to My Nginx Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f8f9fa;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #2d3e50;
+            color: #fff;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 2rem auto;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            padding: 2rem;
+        }
+
+        .images {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 2rem 0;
+        }
+
+        .images img {
+            width: 220px;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 6px;
+            background: #e0e0e0;
+            box-shadow: 0 1px 4px rgba(0, 0, 0, 0.07);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .images img:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            color: #888;
+            padding: 1rem 0;
+            font-size: 0.95rem;
+        }
+
+
+        .hello_nginx {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            font-size: 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .hello_nginx:hover {
+            background-color: #0056b3;
+        }
+
+        .hello_nginx:focus {
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.5);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Welcome to My Nginx Server</h1>
+        <p>Your server is up and running!</p>
+    </header>
+    <main>
+        <h2>About This Page</h2>
+        <p>
+            This is a sample landing page served by Nginx. You can customize this page by editing
+            <code>index.html</code>.
+        </p>
+        <div class="images">
+            <img src="./static/first.jpg" alt="Image 1">
+            <img src="./static/second.jpg" alt="Image 2">
+            <img src="./static/third.jpg" alt="Image 3">
+        </div>
+        <p>
+            Replace the images above by adding your own <code>src</code> URLs.
+        </p>
+        <button class="hello_nginx" onclick="alert('Hello from Nginx!')">Say hello by clicking me!</button>
+    </main>
+    <footer class="footer">
+        &copy; 2024 Your Name. Powered by Nginx.
+    </footer>
+
+    <script>
+        console.log("Nginx landing page loaded successfully.");
+
+        const date = new Date();
+
+        const footer = document.getElementsByClassName('footer')[0];
+        footer.innerHTML = `&copy; ${date.getFullYear()} Python. Powered by Nginx.`;
+
+    </script>
+</body>
+
+</html>
